@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; object-src 'none'; form-action 'none'">
+<title>Research · Private Access</title><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body><main id="gate"><section class="login"><div class="eyebrow">Private research</div><h1>Open the research library</h1><p>Enter the shared password to unlock the reports in this browser.</p>
+<form id="unlock"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required autofocus><button id="unlock-button" type="submit">Unlock research</button><p id="status" role="status" aria-live="polite"></p></form><noscript>JavaScript is required to decrypt the reports.</noscript></section></main>
+<section id="viewer" hidden><header class="bar"><a href="#" id="home">Research library</a><label for="report">Report</label><select id="report"></select><button id="lock" type="button">Lock</button></header><iframe id="frame" title="Research report" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></section></body></html>

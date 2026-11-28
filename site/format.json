@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "algorithm": "AES-256-GCM",
+  "kdf": "PBKDF2-SHA256",
+  "iterations": 600000,
+  "salt": "WEu4yCYvLS38b/w5MWNGqg==",
+  "iv": "BleKUX9qD6bDncFQ",
+  "aad": "wb-intel-pages:v1",
+  "compression": "gzip",
+  "payload": "payload.enc"
+}
